@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs - FitLife Gym</title>
+  <link rel="stylesheet" href="program.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">FitLife<span>Gym</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#programs" class="active">Programs</a></li>
+      <li><a href="trainers.html">Trainers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  <div class="menu-icon" id="menuIcon" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+  </nav>
+
+  <!-- Programs Hero with Video -->
+  <section class="programs-hero">
+    <div class="bg-video">
+      <img src="./images/pexels-victorfreitas-949126.jpg" alt="">
+    </div>
+    <div class="video-overlay"></div>
+    <div class="programs-hero-content">
+      <h1>Our Fitness Programs</h1>
+      <p>Explore a variety of workouts designed to challenge and inspire you.</p>
+      <a href="#programs-content"><img src="./images/down arrow.png" alt="" class="logoarrow"></a>
+    </div>
+  </section>
+
+  <!-- Programs Content -->
+  <section id="programs-content">
+    <div class="program-card">
+      <img src="./images/pexels-photo-841130.jpeg" alt="Strength Training">
+      <h2>Strength Training</h2>
+      <p>Build muscle, increase endurance, and push your limits with guided strength programs.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="./images/cardiac.jpg" alt="Cardio Workouts">
+      <h2>Cardio Workouts</h2>
+      <p>Boost stamina and improve heart health with high-energy cardio sessions.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="./images/yoga.jpg" alt="Yoga">
+      <h2>Yoga & Flexibility</h2>
+      <p>Enhance flexibility, balance, and mindfulness with calming yoga practices.</p>
+    </div>
+
+    <div class="program-card">
+      <img src="./images/crossfit training.jpg" alt="CrossFit">
+      <h2>CrossFit Training</h2>
+      <p>Experience intense workouts combining strength and cardio for full-body results.</p>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FitLife Gym. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

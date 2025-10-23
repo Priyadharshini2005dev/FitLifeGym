@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - FitLife Gym</title>
+  <link rel="stylesheet" href="contact.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">FitLife<span>Gym</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="trainers.html">Trainers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="menu-icon" id="menuIcon" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+  </nav>
+
+  <!-- Branches Section -->
+  <section class="branches">
+    <h2>Our Branches</h2>
+    <div class="branches-container">
+      <div class="branch-box">
+        <h3>Chennai</h3>
+        <p>Anna Nagar, Chennai - 600040</p>
+      </div>
+      <div class="branch-box">
+        <h3>Bangalore</h3>
+        <p>Indiranagar, Bangalore - 560038</p>
+      </div>
+      <div class="branch-box">
+        <h3>Hyderabad</h3>
+        <p>Banjara Hills, Hyderabad - 500034</p>
+      </div>
+      <div class="branch-box">
+        <h3>Mumbai</h3>
+        <p>Bandra West, Mumbai - 400050</p>
+      </div>
+      <div class="branch-box">
+        <h3>Delhi</h3>
+        <p>Connaught Place, New Delhi - 110001</p>
+      </div>
+      <div class="branch-box">
+        <h3>Pune</h3>
+        <p>Koregaon Park, Pune - 411001</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form">
+    <h2>For queries</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="tel" placeholder="Your Phone" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FitLife Gym. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

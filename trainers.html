@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Trainers - Gym Fitness</title>
+  <link rel="stylesheet" href="trainers.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">FitLife<span>Gym</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="trainers.html" class="active">Trainers</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="menu-icon" id="menuIcon" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+  </nav>
+  <!-- Trainers Section -->
+  <section class="trainers-section">
+    <h1>Meet Our Trainers</h1>
+
+    <!-- Yoga -->
+    <div class="category">
+      <h2>Yoga</h2>
+      <div class="trainers-row">
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Trainer">
+          <h3>Ananya Sharma</h3>
+          <p>Yoga & Meditation</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/25.jpg" alt="Trainer">
+          <h3>Priya Verma</h3>
+          <p>Power Yoga</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Trainer">
+          <h3>Ravi Kumar</h3>
+          <p>Hatha Yoga</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cardiovascular -->
+    <div class="category">
+      <h2>Cardiovascular / Aerobic</h2>
+      <div class="trainers-row">
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Trainer">
+          <h3>Rahul Mehta</h3>
+          <p>Cardio Specialist</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/19.jpg" alt="Trainer">
+          <h3>Sneha Kapoor</h3>
+          <p>Aerobics Trainer</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/64.jpg" alt="Trainer">
+          <h3>Vikram Singh</h3>
+          <p>Endurance Coach</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Strength -->
+    <div class="category">
+      <h2>Strength / Resistance</h2>
+      <div class="trainers-row">
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Trainer">
+          <h3>Arjun Yadav</h3>
+          <p>Strength Training</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Trainer">
+          <h3>Karan Patel</h3>
+          <p>Resistance Training</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Trainer">
+          <h3>Neha Gupta</h3>
+          <p>Weight Training</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flexibility -->
+    <div class="category">
+      <h2>Flexibility & Mobility</h2>
+      <div class="trainers-row">
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/15.jpg" alt="Trainer">
+          <h3>Meera Rao</h3>
+          <p>Pilates & Stretching</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/21.jpg" alt="Trainer">
+          <h3>Siddharth Joshi</h3>
+          <p>Mobility Expert</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/27.jpg" alt="Trainer">
+          <h3>Ritika Das</h3>
+          <p>Flexibility Coach</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Balance -->
+    <div class="category">
+      <h2>Balance & Coordination</h2>
+      <div class="trainers-row">
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/40.jpg" alt="Trainer">
+          <h3>Manoj Pillai</h3>
+          <p>Balance Specialist</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Trainer">
+          <h3>Aditi Nair</h3>
+          <p>Coordination Trainer</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="Trainer">
+          <h3>Deepak Sharma</h3>
+          <p>Functional Balance</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Functional Training -->
+    <div class="category">
+      <h2>Functional Training</h2>
+      <div class="trainers-row">
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/70.jpg" alt="Trainer">
+          <h3>Aditya Rao</h3>
+          <p>Functional Strength</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/women/80.jpg" alt="Trainer">
+          <h3>Kavya Iyer</h3>
+          <p>CrossFit & HIIT</p>
+        </div>
+        <div class="trainer-card">
+          <img src="https://randomuser.me/api/portraits/men/90.jpg" alt="Trainer">
+          <h3>Rohit Menon</h3>
+          <p>Sports Conditioning</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FitLife Gym. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
